@@ -1,0 +1,10 @@
+# Font
+
+
+font_family       GohuFont uni14 Nerd Font Mono
+
+
+# BEGIN_KITTY_THEME
+# 1984 Dark
+include current-theme.conf
+# END_KITTY_THEME
