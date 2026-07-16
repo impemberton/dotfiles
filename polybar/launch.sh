@@ -7,7 +7,8 @@ killall -q polybar
 while pgrep -u $UID -x polybar >/dev/null; do sleep 1; done
 
 # Launch Polybar
-polybar main &
+env XDG_CURRENT_DESKTOP=Unity polybar main &
+
 
 # Launch the fullscreen handler
 ~/.config/polybar/scripts/fullscreen-handler.sh &
